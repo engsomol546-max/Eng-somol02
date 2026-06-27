@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+body{
+    background:#f5f5f5;
+}
+/* Navbar */
+.navbar{
+    box-shadow:0 2px 10px rgba(0,0,0,.2);
+}
+.navbar-brand{
+    font-size:30px;
+    font-weight:bold;
+}
+.nav-link{
+    margin-left:15px;
+    transition:.3s;
+}
+.nav-link:hover{
+    color:orange !important;
+}
+/* Banner */
+.alert{
+    border-radius:10px;
+}
+.alert h2{
+    font-weight:bold;
+}
+/* Category Button */
+.btn-outline-primary,
+.btn-outline-success,
+.btn-outline-warning,
+.btn-outline-danger{
+    margin-right:10px;
+    margin-bottom:10px;
+    
+}
+/* Product Card */
+.card{
+    border:none;
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 4px 12px rgba(0,0,0,.2);
+    transition:.4s;
+    margin-bottom:25px;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 10px 20px rgba(0,0,0,.3);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.card-body{
+    text-align:center;
+    background-color: rgb(109, 109, 117);
+}
+
+.card-body h3{
+    font-size:28px;
+    margin-bottom:10px;
+    color: rgb(0, 136, 255);
+}
+
+.card-body p{
+    font-size:20px;
+}
+
+del{
+    color:gray;
+}
+
+.badge{
+    font-size:16px;
+    padding:8px 10px;
+}
+
+/* Buy Button */
+.btn-success{
+    
+    font-size:18px;
+    font-weight:bold;
+    border-radius:8px;
+    transition:.3s;
+    
+
+    
+}
+.btn-success:hover{
+    transform:scale(1.05);
+    
+}
+
+/* More Button */
+.card .btn-outline-success,
+.card .btn-outline-warning,
+.card .btn-outline-danger{
+    border-radius:8px;
+    background-color: rgb(159, 159, 167);
+}
+
+/* Subscribe */
+input.form-control{
+    height:50px;
+    font-size:18px;
+}
+
+.input-group button{
+    width:140px;
+    
+}
+
+/* Footer */
+footer{
+    font-size:18px;
+    letter-spacing:1px;
+}
+
+/* Responsive */
+@media(max-width:768px){
+
+.navbar-brand{
+    font-size:24px;
+}
+
+.card img{
+    height:180px;
+}
+
+.card-body h3{
+    font-size:22px;
+}
+
+
+}
+
+
+    </style>
+</head>
+  <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My-Shop</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<body>
+    <!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+
+        <a class="navbar-brand fw-bold" href="#">My-Shop</a>
+
+        <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+
+            <ul class="navbar-nav me-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="#">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Shop</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Contact</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Promotion</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">New Arrival</a>
+                </li>
+            </ul>
+            <button class="btn btn-outline-light">
+                Register Now
+            </button>
+        </div>
+    </div>
+</nav>
+<!-- Banner -->
+<div class="container mt-4">
+<div class="alert alert-success text-center">
+<h2>
+Buy Now Get
+<span class="text-danger">Discount 20%</span>
+</h2>
+
+</div>
+
+</div>
+
+<!-- Category -->
+
+<div class="container">
+<button class="btn btn-outline-primary">All</button>
+<button class="btn btn-outline-success">Electronics</button>
+<button class="btn btn-outline-warning">Fashion</button>
+<button class="btn btn-outline-danger">Accessories</button>
+</div>
+<!-- Product -->
+<div class="container mt-4">
+<div class="row">
+<!-- Card 1 -->
+<div class="col-md-3">
+<div class="card">
+<img src="img/photo_2026-06-27_22-05-11.jpg" class="card-img-top">
+<div class="card-body">
+<h3>Iphone 17 Pro max</h3>
+<p>
+<del>$2000.99</del>
+<span class="badge bg-danger">$1888.88</span>
+</p>
+<button class="btn btn-info w-100">
+Buy
+</button>
+<br><br>
+<button class="btn btn-outline-success w-100">
+More Iphone
+</button>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="col-md-3">
+
+<div class="card">
+<img src="img/download (2).jpg" class="card-img-top">
+<div class="card-body">
+<h3>Scoopy 026</h3>
+<p>
+<del>$2999.99</del>
+<span class="badge bg-warning">$2444.99</span>
+</p>
+<button class="btn btn-danger w-100">
+Buy
+</button>
+<br><br>
+<button class="btn btn-outline-warning w-100">
+More Scoopy Morto
+</button>
+</div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="col-md-3">
+<div class="card">
+<img src="img/photo_2026-06-27_22-05-29.jpg" class="card-img-top">
+<div class="card-body">
+<h3>Mac book </h3>
+<p>
+<del>$4000.99</del>
+<span class="badge bg-success">$3700.99</span>
+</p>
+<button class="btn btn-warning w-100">
+Buy
+</button>
+<br><br>
+<button class="btn btn-outline-danger w-100">
+More Laptop
+</button>
+</div>
+</div>
+</div>
+<!-- Card 4 -->
+<div class="col-md-3">
+    <div class="card">
+        <img src="img/photo_2026-06-27_22-05-43.jpg" class="card-img-top">
+        <div class="card-body">
+            <h3>Ford Raptor</h3>
+            <p>
+                <del>$150000.00</del>
+                <span class="badge bg-primary">$09999.99</span>
+            </p>
+            <button class="btn btn-success w-100">Buy</button>
+            <br><br>
+            <button class="btn btn-outline-danger w-100">More Car</button>
+        </div> </div> </div> </div> </div> <div class="container mt-5">
+    <h2 class="text-success">Subscribe to our shop</h2>
+    <div class="input-group">
+        <input type="email" class="form-control" placeholder="Enter your email">
+        <button class="btn btn-primary">Subscribe</button>
+    </div>
+</div>
+
+<footer class="bg-dark text-white text-center p-4 mt-5">
+    © 2029 My-Shop | All Rights Reserved | Call Now: 012 345 678
+</footer>
+
+    
+</body>
+</html>
